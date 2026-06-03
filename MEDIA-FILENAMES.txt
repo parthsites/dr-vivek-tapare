@@ -1,0 +1,20 @@
+Drop clinic photos into:
+outputs/clinic-images/
+
+Recommended image filenames:
+doctor-1.jpg
+reception-1.jpg
+waiting-area-1.jpg
+treatment-room-1.jpg
+equipment-1.jpg
+team-1.jpg
+
+Drop clinic videos into:
+outputs/clinic-videos/
+
+Recommended video filenames:
+clinic-walkthrough.mp4
+implant-awareness.mp4
+oral-care-tips.mp4
+
+The website already points to these paths. Until real media is added, it falls back to the generated clinic hero image.
